@@ -17,7 +17,7 @@ Este repositorio contiene el módulo funcional de **Visión Artificial (Módulo 
 ├── main.py                  # Script principal ejecutable (Prototipo Funcional Final)
 ├── .gitignore               # Exclusiones de Git (archivos pesados y temporales)
 └── README.md                # Documentación técnica del sistema
-
+```
 ## Rendimiento del modelo predictivo
 
 El modelo alojado en aqua_model_v3.keras fue evaluado con un conjunto de prueba independiente de 106 muestras, alcanzando una precisión global (Accuracy) del 98%. A continuación se detalla el reporte de clasificación:
