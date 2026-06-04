@@ -1,0 +1,11 @@
+REPORTE DE CLASIFICACIÓN - AquaAI
+========================================
+                   precision    recall  f1-score   support
+
+            clara       1.00      0.95      0.98        22
+  tipo_a_organica       1.00      0.97      0.99        39
+tipo_b_inorganica       0.96      1.00      0.98        45
+
+         accuracy                           0.98       106
+        macro avg       0.99      0.98      0.98       106
+     weighted avg       0.98      0.98      0.98       106
