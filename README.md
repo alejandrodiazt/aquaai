@@ -14,7 +14,7 @@ Este repositorio contiene el módulo  de **Visión Artificial** para la platafor
 ```text
 ├── aqua_model_v3.keras      # Modelo predictivo CNN entrenado (formato Keras nativo)
 ├── imagenes_prueba/         # Banco de imágenes estáticas para validación del sistema
-├── main.py                  # Script principal ejecutable (Prototipo Funcional Final)
+├── main.py                  # Script principal ejecutable (prototipo funcional final)
 ├── .gitignore               # Exclusiones de Git (archivos pesados y temporales)
 └── README.md                # Documentación técnica del sistema
 ```
