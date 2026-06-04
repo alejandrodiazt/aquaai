@@ -1,6 +1,6 @@
 # AquaAI - Sistema de Soporte a la Decisión
 
-Este repositorio contiene el módulo funcional de **Visión Artificial (Módulo 06)** para la plataforma **AquaAI**. El sistema integra una red neuronal convolucional (CNN) optimizada para el diagnóstico visual del tipo de agua con algoritmos de control físico-químico en tiempo real. Su objetivo es calcular con precisión matemática las dosis óptimas de coagulante y desinfectante en plantas de tratamiento de agua, minimizando el error humano y optimizando el uso de reactivos industriales.
+Este repositorio contiene el módulo  de **Visión Artificial** para la plataforma **AquaAI**. El sistema integra una red neuronal convolucional (CNN) optimizada para el diagnóstico visual del tipo de agua con algoritmos de control físico-químico en tiempo real. Su objetivo es calcular con precisión matemática las dosis óptimas de coagulante y desinfectante en plantas de tratamiento de agua, minimizando el error humano y optimizando el uso de reactivos industriales.
 
 ## Características principales
 
