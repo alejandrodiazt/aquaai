@@ -39,5 +39,7 @@ Bashpip install opencv-python numpy tensorflow
 Ejecutar el script principal desde la terminal de comandos: python main.py
 
 Seleccionar la modalidad operativa en el menú interactivo:
-Opción 1: Inicia la captura de cámara web y despliega la ventana gráfica de control de parámetros (NTU y Temperatura). Presiona la tecla q para cerrar la sesión.
-Opción 2: Despliega la lista de imágenes del directorio imagenes_prueba. Selecciona el índice numérico correspondiente para procesar la imagen de forma estática y ajustar la dosificación mediante los controladores gráficos. Presiona q para regresar al menú.
+
+*   Opción 1: Inicia la captura de cámara web y despliega la ventana gráfica de control de parámetros (NTU y Temperatura). Presiona la tecla q para cerrar la sesión.
+
+*   Opción 2: Despliega la lista de imágenes del directorio imagenes_prueba. Selecciona el índice numérico correspondiente para procesar la imagen de forma estática y ajustar la dosificación mediante los controladores gráficos. Presiona q para regresar al menú.
